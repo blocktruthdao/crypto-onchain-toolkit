@@ -1,0 +1,4 @@
+me.focus >= 3 -> skill 65, guard 35
+opp.focus >= 3 -> guard 60, strike 40
+opp.last == guard -> charge 60, break 40
+always -> charge 35, strike 35, guard 30
