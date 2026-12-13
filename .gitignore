@@ -1,0 +1,5 @@
+.env
+*.local.txt
+wallets/
+__pycache__/
+*.pyc
